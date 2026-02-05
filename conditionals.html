@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+        //if, else if, else
+
+        let food = "rice"
+
+        if (food == "beans"){
+            console.log("I have food");
+            
+        }
+        else if (food == "ekuru"){
+            console.log("I have ekuru");
+            
+        }
+        else if (food == "rice"){
+            console.log("I have rice");
+            
+        }
+        else{
+            console.log("omo, no food");
+            
+        }
+
+        //clk
+
+        //range of 0 ➡ 39 ➡ F
+        //range of 40 ➡ 44 ➡ E
+        //range of 45 ➡ 49 ➡ D
+
+        let score = 70;
+
+        if(score >= 0 && score <= 39){
+            console.log("F");
+            
+        }else if(score >= 39 && score <= 44){
+            console.log("E");
+            
+        }else if(score >= 45 && score <= 49){
+            console.log("D");
+            
+        }else if(score >= 50 && score <= 59){
+            console.log("C");
+        }else if(score >= 60 && score <= 69){
+            console.log("B");
+        }else if(score >= 70){
+            console.log("A");  
+        }else{
+            console.log("Invalid score");
+            
+        }
+
+        //ass1: make a conditional statement that checks even/odd numbers by using modulo
+        //ass2: make a conditional statement that checks if number is divisible by 3 and logs fizz, if divisible by 5 log buzz, if divisible by 3 and 5, log fizzbuzz
+
+
+        //assignment1:
+
+        let digit = 15
+
+        if(digit % 2 == 0){
+            console.log(`${digit} is an even number`);
+        }else{
+            console.log(`${digit} is an odd number`);
+            
+        }
+
+
+
+        //assignment2:
+        let test_number = 23
+
+        if(test_number % 3 == 0 && test_number % 5 == 0){
+            console.log("fizzbuzz");
+        }
+        else if(test_number % 3 == 0 || test_number % 5 == 0){
+            if(test_number % 3 == 0){
+                console.log("fizz");
+            }
+            else if(test_number % 5 == 0){
+                console.log("buzz");   
+            }
+        }
+        else{
+            console.log(`${test_number} is not divisible by 3 or 5`);   
+        }
+    </script>
+</body>
+</html>

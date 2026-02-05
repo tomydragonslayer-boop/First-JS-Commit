@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <textarea name="" id="characters" onkeyup="check_words()"></textarea>
+    <code id="num">0/1000</code>
+
+
+    <script>
+        console.log(document.getElementById("characters"));
+        
+        function check_words() {
+            console.log(characters.value);
+            let words = characters.value
+
+            // console.log(words.trim().split(" ").length);
+            console.log(words.trim().split("").length);
+            
+            let count = words.trim().split("").length
+
+            num.innerHTML = `${count}/1000`
+        }
+    </script>
+</body>
+</html>
